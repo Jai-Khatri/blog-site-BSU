@@ -1,5 +1,6 @@
 import { useEffect,useState } from "react"
 import "./App.css"
+import Chat from "./Chat.jsx"
 
 const API_URL = import.meta.env.VITE_API_URL || ""
 
@@ -240,6 +241,8 @@ function App() {
           </form>
         </>
       )}
+
+      {user && token && <Chat token={token} apiUrl={API_URL} />}
 
       <section>
         <h2>Posts</h2>

@@ -61,3 +61,61 @@ article {
     grid-template-columns: 1fr;
   }
 }
+
+.chat {
+  border: 1px solid #bbb;
+  padding: 15px;
+  margin-bottom: 35px;
+  text-align: left;
+  border-radius: 5px;
+}
+
+.chatStatus {
+  font-size: 13px;
+  margin: 8px 0;
+}
+
+.chatMessages {
+  height: 250px;
+  overflow-y: auto;
+  padding: 12px;
+  border: 1px solid #ccc;
+}
+
+.chatMessage {
+  padding: 10px 0;
+  border-bottom: 1px solid #ddd;
+  overflow-wrap: anywhere;
+}
+
+.chatMessage strong {
+  font-size: 14px;
+}
+
+.chatMessage small {
+  margin-left: 10px;
+  font-size: 11px;
+  opacity: 0.7;
+}
+
+.chatMessage p {
+  margin-top: 5px;
+}
+
+.chatForm {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  margin-top: 12px;
+  margin-bottom: 0;
+}
+
+.chatForm input {
+  flex: 1;
+  min-width: 0;
+}
+
+.chatForm button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
